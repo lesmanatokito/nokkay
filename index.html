@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══ FLOATING HEARTS BACKGROUND ══ -->
+<div class="hearts-bg"></div>
+
+<!-- PAGE 1 -->
+<section id="page1" class="page">
+  <div class="content">
+    <p class="subtitle">✨ Mark Your Calendar ✨</p>
+    <h1 class="title">Her Special Day<br>is Coming</h1>
+    <p class="tagline">Something beautiful is on its way… 🌸</p>
+    <div class="countdown-wrapper">
+      <div class="countdown-box">
+        <div class="countdown-num" id="cd-days">0</div>
+        <div class="countdown-label">Hari</div>
+      </div>
+      <div class="countdown-box">
+        <div class="countdown-num" id="cd-hours">0</div>
+        <div class="countdown-label">Jam</div>
+      </div>
+      <div class="countdown-box" style="opacity:0;animation:fadeUp 1s 1.35s forwards">
+        <div class="countdown-num" id="cd-mins">0</div>
+        <div class="countdown-label">Menit</div>
+      </div>
+      <div class="countdown-box" style="opacity:0;animation:fadeUp 1s 1.5s forwards;border-color:var(--pink-main);box-shadow:0 0 20px rgba(255,107,174,0.4)">
+        <div class="countdown-num" id="cd-secs">0</div>
+        <div class="countdown-label">Detik</div>
+      </div>
+    </div>
+    <button class="btn-next" onclick="goToPage(2)" style="opacity:0;animation:fadeUp 1s 1.8s forwards">
+      Buka Nok ✨
+    </button>
+  </div>
+</section>
+
+<!-- PAGE 2 -->
+<section id="page2" class="page">
+  <div class="content">
+    <p class="for-you-text">Ada Sesuatu Buat Nok 🎁</p>
+    <p class="hint-text">Klik kado nya nok…</p>
+    <div class="gift-container" id="gift-container">
+      <div class="gift-box">
+        <div class="gift-bow"></div>
+        <div class="gift-lid"></div>
+        <div class="gift-body"></div>
+      </div>
+      <div class="gift-particles"></div>
+    </div>
+    <p class="gift-hint">💝 Klik kado di atas</p>
+  </div>
+</section>
+
+<!-- PAGE 3 -->
+<section id="page3" class="page">
+  <div class="content">
+    <div class="side-photo left">
+      <img src="p1.jpeg" alt="Photo"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <div class="placeholder-icon" style="display:none">📷</div>
+    </div>
+    <div class="center-text">
+      <p class="love-letter-small">greeting letter for you Nok</p>
+      <h2 class="special-day-big">Special Day<br>Nok 🌸</h2>
+      <div class="heart-deco">💗</div>
+      <p style="font-size:0.85rem;color:var(--pink-deep);max-width:260px;margin:0 auto;line-height:1.6;">
+        Hari ini adalah harinok yang paling istimewa, &amp; kebahagiaan untuk nok 🌷
+      </p>
+      <button class="btn-next" onclick="goToPage(5)">Next 💕</button>
+    </div>
+    <div class="side-photo right">
+      <img src="p4.jpeg" alt="Photo"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <div class="placeholder-icon" style="display:none">📷</div>
+    </div>
+  </div>
+</section>
+
+<!-- PAGE 4 -->
+<section id="page4" class="page">
+  <div class="content">
+    <div class="hb-title">Happy Birthday!</div>
+    <div class="hb-subtitle">🎂 Hari yang paling istimewa 🎂</div>
+    <div class="scroll-text-container">
+      <span class="scroll-message" id="scroll-message">
+        🌸 Selamat ulang tahun, semoga hari ini penuh senyuman dan kebahagiaan &nbsp;&nbsp;💖 Semoga semua impian dan harapanmu terwujud tahun ini &nbsp;&nbsp;✨ Kamu begitu berarti, teruslah bersinar dan menjadi cahaya di mana pun kamu berada &nbsp;&nbsp;🎉 Terima kasih sudah hadir di dunia ini — hidupku jauh lebih indah denganmu &nbsp;&nbsp;💝 Happy Birthday, sayang! Semoga tahun ini membawa lebih banyak cinta, tawa, dan petualangan 🌷
+      </span>
+    </div>
+    <button class="btn-next" id="next-btn-p4" onclick="goToPage(5)">
+      next 📸
+    </button>
+  </div>
+</section>
+
+<!-- PAGE 5 -->
+<section id="page5" class="page">
+  <div class="content">
+    <h2 class="memories-title">Our Memories 📸</h2>
+    <p class="memories-subtitle">SETIAP MOMEN BERSAMAMU SELALU BERHARGA</p>
+    <div class="photos-grid">
+      <div class="photo-card">
+        <img src="p1.jpeg" alt="Memory 1" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <div class="placeholder-icon" style="display:none">🌸</div>
+      </div>
+      <div class="photo-card">
+        <img src="p2.jpeg" alt="Memory 2" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <div class="placeholder-icon" style="display:none">💕</div>
+      </div>
+      <div class="photo-card">
+        <img src="p3.jpeg" alt="Memory 3" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <div class="placeholder-icon" style="display:none">🌷</div>
+      </div>
+      <div class="photo-card">
+        <img src="p4.jpeg" alt="Memory 4" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <div class="placeholder-icon" style="display:none">✨</div>
+      </div>
+      <div class="photo-card">
+        <img src="p5.jpeg" alt="Memory 5" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <div class="placeholder-icon" style="display:none">💗</div>
+      </div>
+      <div class="photo-card">
+        <img src="p6.jpeg" alt="Memory 6" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <div class="placeholder-icon" style="display:none">🎀</div>
+      </div>
+    </div>
+    <button class="btn-next" onclick="goToPage(6)">A Moment For You 🎬</button>
+  </div>
+</section>
+
+<!-- PAGE 6 -->
+<section id="page6" class="page">
+  <div class="content">
+    <h2 class="moment-title">A Moment For You 🎬</h2>
+    <p style="font-size:0.85rem;color:var(--pink-main);margin-bottom:10px;letter-spacing:1px;">
+      Spesial untukmu 💝
+    </p>
+    <div class="video-wrapper">
+      <video controls poster="photos/video-thumbnail.jpg">
+        <source src="v.mp4" type="video/mp4">
+        <div class="video-placeholder">
+          <span>🎬</span>
+          Taruh file video kamu di<br><strong>videos/v.mp4</strong>
+        </div>
+      </video>
+    </div>
+    <div class="wishes-section">
+      <h3 class="wishes-title">Birthday Wishes 💌</h3>
+      <div class="wish-card">
+        Selamat berkurang jatah umur di dunia Nok, xixixixiiixi. Tapi serius, di hari spesial Nok ini abah mu ini cuma mau doain yang terbaik buat Nok aja si. 🌸
+      </div>
+      <div class="wish-card">
+        Semoga di hari ulang tahunmu ini, semua kebaikan kembali kepada Nok berlipat ganda. 🌸
+      </div>
+      <div class="wish-card">
+        Terima kasih sudah menjadi pribadi yang selalu menghangatkan hari-hari di sekitarmu.
+        Semoga Nok selalu dikasih kesehatan yang prima, dijauhkan dari hal-hal yang bikin stres, dan didekatkan dengan hal-hal yang bikin bahagia. ✨
+      </div>
+      <div class="wish-card">
+        Di hari yang sangat istimewa ini, semoga setiap doa dan harapan nok dikabulkan.
+        Selamat ulang tahun — semoga tahun ini jadi yang terbaik buat Nok! 💖
+      </div>
+    </div>
+    <button class="btn-next" onclick="goToPage(7)" style="margin-bottom:30px">
+      lanjut nok 🎂
+    </button>
+  </div>
+</section>
+
+<!-- PAGE 7 -->
+<section id="page7" class="page">
+  <div class="content">
+    <div class="final-hb">Happy Birthday!</div>
+    <div class="final-name">🌸 My Lovely 🌸</div>
+    <p class="final-message">
+      Semoga harinok seindah nok, secerah cahaya nok,
+      dan sepenuh cinta yang kamu berikan ke semua orang di sekitarmu. 💕
+    </p>
+
+    <div class="cake-wrapper">
+      <div class="cake-svg-container">
+        <svg width="240" height="200" viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="120" cy="185" rx="100" ry="10" fill="#FFB3D1" opacity="0.5"/>
+          <rect x="30" y="130" width="180" height="55" rx="10" fill="#FF6BAE"/>
+          <rect x="30" y="130" width="180" height="10" rx="5" fill="#E91E8C" opacity="0.4"/>
+          <line x1="60"  y1="140" x2="60"  y2="185" stroke="rgba(255,255,255,0.2)" stroke-width="6"/>
+          <line x1="90"  y1="140" x2="90"  y2="185" stroke="rgba(255,255,255,0.2)" stroke-width="6"/>
+          <line x1="120" y1="140" x2="120" y2="185" stroke="rgba(255,255,255,0.2)" stroke-width="6"/>
+          <line x1="150" y1="140" x2="150" y2="185" stroke="rgba(255,255,255,0.2)" stroke-width="6"/>
+          <line x1="180" y1="140" x2="180" y2="185" stroke="rgba(255,255,255,0.2)" stroke-width="6"/>
+          <rect x="50" y="88" width="140" height="48" rx="8" fill="#FF4DA6"/>
+          <rect x="50" y="88" width="140" height="10" rx="5" fill="#C2185B" opacity="0.35"/>
+          <line x1="75"  y1="98" x2="75"  y2="136" stroke="rgba(255,255,255,0.2)" stroke-width="5"/>
+          <line x1="100" y1="98" x2="100" y2="136" stroke="rgba(255,255,255,0.2)" stroke-width="5"/>
+          <line x1="125" y1="98" x2="125" y2="136" stroke="rgba(255,255,255,0.2)" stroke-width="5"/>
+          <line x1="150" y1="98" x2="150" y2="136" stroke="rgba(255,255,255,0.2)" stroke-width="5"/>
+          <line x1="175" y1="98" x2="175" y2="136" stroke="rgba(255,255,255,0.2)" stroke-width="5"/>
+          <path d="M50,96 Q60,78 70,96 Q80,78 90,96 Q100,78 110,96 Q120,78 130,96 Q140,78 150,96 Q160,78 170,96 Q180,78 190,96" fill="#FFC2E0" stroke="none"/>
+          <circle cx="75"  cy="112" r="3" fill="#FFD700"/>
+          <circle cx="105" cy="105" r="3" fill="#FFFFFF"/>
+          <circle cx="135" cy="115" r="3" fill="#FFD700"/>
+          <circle cx="160" cy="108" r="3" fill="#FFFFFF"/>
+          <circle cx="85"  cy="120" r="2" fill="#FFFFFF"/>
+          <circle cx="150" cy="122" r="2" fill="#FFD700"/>
+          <text x="120" y="126" text-anchor="middle" font-family="Dancing Script,cursive" font-size="14" fill="white" opacity="0.9">Happy B-Day!</text>
+          <!-- Candle 1 -->
+          <rect x="68"  y="60" width="10" height="30" rx="3" fill="#FFD700"/>
+          <ellipse class="candle-flame" cx="73"  cy="56" rx="6" ry="9" fill="#FF6B35" opacity="0.9">
+            <animate attributeName="ry" values="9;11;9;8;9" dur="0.8s" repeatCount="indefinite"/>
+            <animate attributeName="rx" values="6;5;7;5;6" dur="0.6s" repeatCount="indefinite"/>
+          </ellipse>
+          <ellipse cx="73" cy="58" rx="3" ry="4" fill="#FFE066" opacity="0.7"/>
+          <!-- Candle 2 -->
+          <rect x="87"  y="55" width="10" height="35" rx="3" fill="#FF6BAE"/>
+          <ellipse class="candle-flame" cx="92"  cy="51" rx="6" ry="9" fill="#FF6B35" opacity="0.9">
+            <animate attributeName="ry" values="9;8;11;9;9" dur="0.7s" repeatCount="indefinite"/>
+            <animate attributeName="rx" values="6;7;5;6;6" dur="0.9s" repeatCount="indefinite"/>
+          </ellipse>
+          <ellipse cx="92" cy="53" rx="3" ry="4" fill="#FFE066" opacity="0.7"/>
+          <!-- Candle 3 -->
+          <rect x="115" y="52" width="10" height="38" rx="3" fill="#C2185B"/>
+          <ellipse class="candle-flame" cx="120" cy="48" rx="7" ry="10" fill="#FF6B35" opacity="0.9">
+            <animate attributeName="ry" values="10;12;9;11;10" dur="0.65s" repeatCount="indefinite"/>
+            <animate attributeName="rx" values="7;6;8;6;7" dur="0.85s" repeatCount="indefinite"/>
+          </ellipse>
+          <ellipse cx="120" cy="51" rx="4" ry="5" fill="#FFE066" opacity="0.7"/>
+          <!-- Candle 4 -->
+          <rect x="143" y="55" width="10" height="35" rx="3" fill="#FF6BAE"/>
+          <ellipse class="candle-flame" cx="148" cy="51" rx="6" ry="9" fill="#FF6B35" opacity="0.9">
+            <animate attributeName="ry" values="9;10;8;9;9" dur="0.75s" repeatCount="indefinite"/>
+            <animate attributeName="rx" values="6;5;7;5;6" dur="0.95s" repeatCount="indefinite"/>
+          </ellipse>
+          <ellipse cx="148" cy="53" rx="3" ry="4" fill="#FFE066" opacity="0.7"/>
+          <!-- Candle 5 -->
+          <rect x="162" y="60" width="10" height="30" rx="3" fill="#FFD700"/>
+          <ellipse class="candle-flame" cx="167" cy="56" rx="6" ry="9" fill="#FF6B35" opacity="0.9">
+            <animate attributeName="ry" values="9;8;10;9;9" dur="0.9s" repeatCount="indefinite"/>
+            <animate attributeName="rx" values="6;7;5;6;6" dur="0.7s" repeatCount="indefinite"/>
+          </ellipse>
+          <ellipse cx="167" cy="58" rx="3" ry="4" fill="#FFE066" opacity="0.7"/>
+        </svg>
+      </div>
+
+      <button class="blow-btn" id="blow-btn" onclick="blowCandles()">💨 Tiup Lilinnya!</button>
+      <p class="blow-instruction" id="blow-instruction">Tekan tombol untuk meniup lilin! 🎂</p>
+
+      <!-- ✅ TOMBOL WHATSAPP — muncul setelah lilin ditiup -->
+      <a class="wa-btn" id="wa-btn"
+         href="https://wa.me/6282321982264?text=Makasih%20ya%20nok%20udah%20buka%20surprise%20ini%20%F0%9F%8E%82%F0%9F%92%96%20Selamat%20ulang%20tahun!"
+         target="_blank">
+        <span>💬</span> Ucapin Makasih ke Abah mu yang ganteng ini dong
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<script src="main.js"></script>
+</body>
+</html>
